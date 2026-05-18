@@ -9,12 +9,8 @@ class Agent:
         call_llm
     """
 
-    def __init__(self,
-                 model_name: str,
-                 temperature: float):
-        self.model_name = model_name
-        self.temperature = temperature
-
+    def __init__(self):
+        pass
 
     def get_llm_client(self):
         """

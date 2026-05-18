@@ -9,6 +9,7 @@ if __name__ == '__main__':
 
     list_csv, path_csv = find_csv_dataset()
     for i, csv_file in enumerate(list_csv):
+        print(list_csv[i])
         # read titles and articles
         df_extract = load_data(path = f'{path_csv[i]}')
 
@@ -29,5 +30,5 @@ if __name__ == '__main__':
                 errors.append(j)
 
         # save results
-        save_data(pd.DataFrame(dict_articles), f'{path_csv[i]}')
+        save_data(pd.DataFrame(dict_articles), f'{list_csv[i].split(".csv")[0]}')
 
